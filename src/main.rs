@@ -10,8 +10,7 @@ static ARGS: LazyLock<Args> = LazyLock::new(|| Args::parse());
 
 fn main() {
     match (ARGS.day, ARGS.part) {
-        (1, 1) => days::day1part1(),
-        (1, 2) => days::day1part2(),
+        (1, _) => days::day1(),
         _ => println!("Not yet..."),
     }
 }
