@@ -17,5 +17,5 @@ pub fn get_input() -> String {
     let dir = { if ARGS.sample { "sample" } else { "input" } };
     let path = format!("{}/day{}.txt", dir, ARGS.day);
     let line = fs::read_to_string(&path).expect(&format!("Failed reading {}", &path));
-    line
+    line.trim().to_string()
 }
