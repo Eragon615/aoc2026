@@ -1,8 +1,8 @@
-use crate::{ARGS, util::get_input};
+use crate::{ARGS, util::get_input_vectored};
 use std::collections::HashMap;
 
 pub fn day1() {
-    let input = get_input();
+    let input = get_input_vectored();
     let mut map = HashMap::new();
     for num in input {
         let number: u32 = num
