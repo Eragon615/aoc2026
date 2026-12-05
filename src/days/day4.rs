@@ -20,16 +20,14 @@ pub fn day4() {
 
 fn find_picture_size(barcode: Vec<char>) -> usize {
     let mut output = 0;
-    'section: for i in 1..barcode.len() {
-        let mut picture: Vec<char> = barcode[0..=i].to_vec();
+    'section: for i in 1..=barcode.len() {
+        let mut picture: Vec<char> = barcode[0..i].to_vec();
         for section in barcode.chunks(i).map(|c| c.to_vec()) {
             for j in 0..section.len() {
                 if picture[j] == section[j] {
-                    continue;
                 } else if picture[j] == '?' {
                     picture[j] = section[j];
                 } else if section[j] == '?' {
-                    continue;
                 } else if picture[j] != section[j] {
                     continue 'section;
                 }
