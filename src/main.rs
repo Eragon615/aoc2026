@@ -13,6 +13,8 @@ fn main() {
         (1, _) => days::day1(),
         (2, 1) => days::day2part1(),
         (2, 2) => days::day2part2(),
+        (3, _) => days::day3(),
+        (4, _) => days::day4(),
         _ => println!("Not yet..."),
     }
 }
